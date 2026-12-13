@@ -5,7 +5,6 @@ I build full-stack and AI tools, mostly for health and science problems.
 ## What I'm working on
 
 - **[Clinical Trial Finder](https://trial-finder.spatialplatforms.workers.dev)**: describe a patient in plain words and get recruiting trials from ClinicalTrials.gov, each with a checklist of why it may or may not fit. TypeScript on Cloudflare Workers with D1, passkey sign-in, an LLM reader that falls back to rules, and an eval set that runs in CI. [Code](https://github.com/nrally1/trial_finder)
-- **[Spatial AI](https://getspatialai.com)**: a knowledge base product I'm building.
 
 ## Earlier projects
 
